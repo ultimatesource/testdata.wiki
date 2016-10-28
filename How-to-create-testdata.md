@@ -1,6 +1,6 @@
-**Copied from [devonogear/devonogear wiki](https://github.com/denovogear/denovogear/wiki/Developer:-Notes#updating-test-data) and PR  [devonogear/devonogear#113] (https://github.com/denovogear/denovogear/pull/113)**
+**Copied from [devonogear/devonogear wiki](https://github.com/denovogear/denovogear/wiki/Developer:-Notes#updating-test-data) and PR [devonogear/devonogear#113] (https://github.com/denovogear/denovogear/pull/113)**
 
-
+### [devonogear/devonogear#113] (https://github.com/denovogear/denovogear/pull/113) ###
 SHA256 is considered more secure that MD5, so it is a good idea to use it to validate our `testdata.tar.gz` download.
 
 At the same time, create a `make_testdata_sum` target to simplify the calculation of the SHA256, e.g.
@@ -13,7 +13,7 @@ At the same time, create a `make_testdata_sum` target to simplify the calculatio
  6. Run `make testdata` to verify that it works. 
 
 
-##Updating Test data##
+## [Updating Test data] (https://github.com/denovogear/denovogear/wiki/Developer:-Notes#updating-test-data) ##
 
 
 If you add or edit files in the [test data repository](https://github.com/denovogear/testdata) you will need to edit the `Tests/CMakeLists.txt` file of the `denovogear` repo to ensure the new data is downloaded when tests are run. Specifically you  need to include the sha-1 hash for the commit that includes your changes and an SHA256 checksum for the contents of the repo. 
